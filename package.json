@@ -1,0 +1,48 @@
+{
+	"name": "local-apache-modules",
+	"productName": "Apache Modules",
+	"version": "0.1.0",
+	"author": "Remon Pel",
+	"keywords": [
+		"local-addon"
+	],
+	"bgColor": "#b0413e",
+	"icon": "icon.svg",
+	"slug": "local-apache-modules",
+	"description": "Per-site Apache module management for Local: see which modules are loaded, enable extras like mod_headers with one click, and restart to apply.",
+	"renderer": "lib/renderer.js",
+	"main": "lib/main.js",
+	"license": "GPL-3.0-or-later",
+	"scripts": {
+		"build": "tsc",
+		"watch": "tsc --watch"
+	},
+	"devDependencies": {
+		"@getflywheel/local": "^9",
+		"@types/react": "^18.2.24",
+		"typescript": "^4"
+	},
+	"peerDependencies": {
+		"react": ">= 16.4.0",
+		"react-dom": ">= 16.4.0"
+	},
+	"dependencies": {
+		"@getflywheel/local-components": "^17",
+		"classnames": "^2.5.1",
+		"dateformat": "^3.0.3",
+		"lodash": "^4.18.1",
+		"prop-types": "^15.8.1",
+		"react": "~16.14.0",
+		"react-dom": "~16.14.0"
+	},
+	"bundleDependencies": [
+		"@getflywheel/local-components",
+		"classnames",
+		"dateformat",
+		"lodash",
+		"prop-types"
+	],
+	"engines": {
+		"local-by-flywheel": ">=9.0.0"
+	}
+}
