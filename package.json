@@ -6,7 +6,7 @@
 	"keywords": [
 		"local-addon"
 	],
-	"bgColor": "#b0413e",
+	"bgColor": "#fdf0ea",
 	"icon": "icon.svg",
 	"slug": "local-apache-modules",
 	"description": "Per-site Apache module management for Local: see which modules are loaded, enable extras like mod_headers with one click, and restart to apply.",
