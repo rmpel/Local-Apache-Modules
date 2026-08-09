@@ -1,14 +1,13 @@
 {
 	"name": "local-apache-modules",
 	"productName": "Apache Modules",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"author": "Remon Pel",
 	"keywords": [
 		"local-addon"
 	],
 	"bgColor": "#fdf0ea",
 	"icon": "icon.svg",
-	"slug": "local-apache-modules",
 	"description": "Per-site Apache module management for Local: see which modules are loaded, enable extras like mod_headers with one click, and restart to apply.",
 	"renderer": "lib/renderer.js",
 	"main": "lib/main.js",
